@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Sphere | Modern Clothing Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="hero">
+        <div class="hero__mesh hero__mesh--one"></div>
+        <div class="hero__mesh hero__mesh--two"></div>
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <span class="eyebrow">Elite Sphere Atelier</span>
+            <h1>Fashion that feels tailored for the spotlight.</h1>
+            <p>
+              A premium clothing storefront with account access, cart storage, checkout,
+              and order tracking built in plain HTML, CSS, and JavaScript.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#catalog">Shop Collection</a>
+              <a class="btn btn--ghost" href="/auth.html">Create Account</a>
+            </div>
+          </div>
+
+          <div class="hero__panel">
+            <div class="hero-card">
+              <p class="hero-card__label">New Drop</p>
+              <h2>Tailored neutrals. Satin drape. Streetwear edge.</h2>
+              <p class="hero-card__text">
+                Discover a curated product line with clean aesthetics and a premium commerce flow.
+              </p>
+              <div class="hero-card__stats">
+                <div>
+                  <strong>20</strong>
+                  <span>Seeded products</span>
+                </div>
+                <div>
+                  <strong>04</strong>
+                  <span>Categories</span>
+                </div>
+                <div>
+                  <strong>24/7</strong>
+                  <span>Online store</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="spotlight">
+        <div class="container spotlight__grid">
+          <article class="spotlight-card">
+            <span>Curated edits</span>
+            <h3>Luxury layering built for elevated everyday style.</h3>
+          </article>
+          <article class="spotlight-card">
+            <span>Fast checkout</span>
+            <h3>Register, add products, and place real orders through the backend.</h3>
+          </article>
+          <article class="spotlight-card">
+            <span>Brand-first design</span>
+            <h3>Custom storefront visuals created from scratch without frameworks.</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalog">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Storefront</span>
+              <h2>Shop the collection</h2>
+            </div>
+            <p>Search the catalog, filter by category, choose size and color, then add to cart.</p>
+          </div>
+
+          <div class="filters">
+            <label class="field">
+              <span>Search</span>
+              <input id="searchInput" type="search" placeholder="Search jackets, dresses, tees..." />
+            </label>
+            <label class="field">
+              <span>Category</span>
+              <select id="categorySelect">
+                <option value="all">All Categories</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Product Type</span>
+              <select id="typeSelect">
+                <option value="all">All Types</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="featuredRibbon" class="featured-ribbon"></div>
+          <div id="productGrid" class="product-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toastHost" class="toast-host"></div>
+
+    <script type="module" src="/js/home.js"></script>
+  </body>
+</html>

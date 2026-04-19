@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Sphere | Cart & Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+      <section class="container page-heading">
+        <div>
+          <span class="eyebrow">Cart & Checkout</span>
+          <h1>Review your picks and place the order.</h1>
+        </div>
+        <p>Your cart stays linked to the signed-in account and is saved in the database.</p>
+      </section>
+
+      <section class="container cart-layout">
+        <div>
+          <div id="cartAuthMessage" class="empty-state empty-state--hidden"></div>
+          <div id="cartItems" class="cart-list"></div>
+        </div>
+
+        <aside class="checkout-card">
+          <div class="checkout-card__summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+              <span>Items</span>
+              <strong id="itemCount">0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="subtotalAmount">INR 0</strong>
+            </div>
+          </div>
+
+          <form id="checkoutForm" class="form-stack">
+            <label class="field">
+              <span>Full Name</span>
+              <input id="shippingName" type="text" placeholder="Customer name" required />
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input id="shippingEmail" type="email" placeholder="customer@email.com" required />
+            </label>
+
+            <label class="field">
+              <span>Phone</span>
+              <input id="shippingPhone" type="tel" placeholder="+91 98765 43210" required />
+            </label>
+
+            <label class="field">
+              <span>Address</span>
+              <textarea id="shippingAddress" rows="4" placeholder="House no, street, city, state, PIN code" required></textarea>
+            </label>
+
+            <label class="field">
+              <span>Payment Method</span>
+              <select id="paymentMethod" required>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="UPI">UPI</option>
+                <option value="Card">Card</option>
+              </select>
+            </label>
+
+            <button class="btn btn--primary btn--block" type="submit">Place Order</button>
+          </form>
+        </aside>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toastHost" class="toast-host"></div>
+
+    <script type="module" src="/js/cart.js"></script>
+  </body>
+</html>

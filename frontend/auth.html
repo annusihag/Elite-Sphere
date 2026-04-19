@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Sphere | Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="auth-page">
+      <section class="container auth-layout">
+        <div class="auth-intro">
+          <span class="eyebrow">Account Access</span>
+          <h1>Join the Elite Sphere experience.</h1>
+          <p>
+            Create an account to save your cart, place orders, and revisit your purchases anytime.
+          </p>
+          <div class="auth-intro__panel">
+            <h3>What’s included</h3>
+            <ul>
+              <li>Secure registration and login</li>
+              <li>Database-backed cart items</li>
+              <li>Order placement and history</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div class="auth-switch">
+            <button id="loginTab" class="auth-switch__btn auth-switch__btn--active" type="button">Sign In</button>
+            <button id="registerTab" class="auth-switch__btn" type="button">Create Account</button>
+          </div>
+
+          <form id="authForm" class="form-stack">
+            <div id="nameField" class="field hidden">
+              <span>Full Name</span>
+              <input id="nameInput" type="text" placeholder="Enter your full name" />
+            </div>
+
+            <label class="field">
+              <span>Email</span>
+              <input id="emailInput" type="email" placeholder="you@example.com" required />
+            </label>
+
+            <label class="field">
+              <span>Password</span>
+              <input id="passwordInput" type="password" placeholder="Minimum 6 characters" required />
+            </label>
+
+            <button id="authSubmit" class="btn btn--primary btn--block" type="submit">Sign In</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toastHost" class="toast-host"></div>
+
+    <script type="module" src="/js/auth.js"></script>
+  </body>
+</html>

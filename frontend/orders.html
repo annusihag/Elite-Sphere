@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Sphere | Orders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+      <section class="container page-heading">
+        <div>
+          <span class="eyebrow">Order History</span>
+          <h1>Track every order placed by the customer account.</h1>
+        </div>
+        <p>Placed orders are pulled from the database and displayed with purchased items.</p>
+      </section>
+
+      <section class="container">
+        <div id="ordersAuthMessage" class="empty-state empty-state--hidden"></div>
+        <div id="ordersList" class="orders-list"></div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toastHost" class="toast-host"></div>
+
+    <script type="module" src="/js/orders.js"></script>
+  </body>
+</html>

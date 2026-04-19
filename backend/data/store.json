@@ -1,0 +1,549 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Annu Sihag",
+      "email": "annusihag@gmail.com",
+      "passwordHash": "$2a$10$k6J25O8G1F6tz4YZG90q5.jr3KLwS/1B4lEkPFgf5H4xOVqlRMEHa",
+      "createdAt": "2026-04-19T16:21:00.620Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Outerwear",
+      "slug": "outerwear"
+    },
+    {
+      "id": 2,
+      "name": "Essentials",
+      "slug": "essentials"
+    },
+    {
+      "id": 3,
+      "name": "Womenswear",
+      "slug": "womenswear"
+    },
+    {
+      "id": 4,
+      "name": "Streetwear",
+      "slug": "streetwear"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Noir Tailored Blazer",
+      "slug": "noir-tailored-blazer",
+      "description": "A sharp structured blazer crafted for elevated day-to-night styling.",
+      "price": 4899,
+      "comparePrice": 5699,
+      "stock": 14,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1594938328870-9623159c8c99?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Charcoal"
+      ],
+      "categoryId": 1,
+      "categoryName": "Outerwear",
+      "categorySlug": "outerwear",
+      "productType": "Blazer"
+    },
+    {
+      "id": 2,
+      "name": "Sandstone Utility Jacket",
+      "slug": "sandstone-utility-jacket",
+      "description": "Lightweight layering piece with clean lines, utility pockets, and a soft premium finish.",
+      "price": 3799,
+      "comparePrice": 4299,
+      "stock": 20,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sand",
+        "Olive"
+      ],
+      "categoryId": 1,
+      "categoryName": "Outerwear",
+      "categorySlug": "outerwear",
+      "productType": "Jacket"
+    },
+    {
+      "id": 3,
+      "name": "Studio Knit Tee",
+      "slug": "studio-knit-tee",
+      "description": "A heavyweight premium cotton tee designed for daily wear with a luxury silhouette.",
+      "price": 1499,
+      "comparePrice": 1899,
+      "stock": 36,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Ivory",
+        "Mocha",
+        "Black"
+      ],
+      "categoryId": 2,
+      "categoryName": "Essentials",
+      "categorySlug": "essentials",
+      "productType": "T-Shirt"
+    },
+    {
+      "id": 4,
+      "name": "Contour Satin Dress",
+      "slug": "contour-satin-dress",
+      "description": "Minimal satin dress with a graceful drape and a polished evening-ready finish.",
+      "price": 3299,
+      "comparePrice": 3899,
+      "stock": 11,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Ruby",
+        "Pearl"
+      ],
+      "categoryId": 3,
+      "categoryName": "Womenswear",
+      "categorySlug": "womenswear",
+      "productType": "Dress"
+    },
+    {
+      "id": 5,
+      "name": "Vista Wide-Leg Trousers",
+      "slug": "vista-wide-leg-trousers",
+      "description": "Tailored wide-leg trousers with effortless flow and a crisp, flattering rise.",
+      "price": 2599,
+      "comparePrice": 2999,
+      "stock": 16,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1506629905607-5546f74f0d65?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Stone",
+        "Ink"
+      ],
+      "categoryId": 3,
+      "categoryName": "Womenswear",
+      "categorySlug": "womenswear",
+      "productType": "Trousers"
+    },
+    {
+      "id": 6,
+      "name": "Apex Cargo Set",
+      "slug": "apex-cargo-set",
+      "description": "Relaxed-fit streetwear set with oversized detailing and all-day comfort.",
+      "price": 4199,
+      "comparePrice": 4899,
+      "stock": 18,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Taupe",
+        "Graphite"
+      ],
+      "categoryId": 4,
+      "categoryName": "Streetwear",
+      "categorySlug": "streetwear",
+      "productType": "Co-ord Set"
+    },
+    {
+      "id": 7,
+      "name": "Monarch Denim Overshirt",
+      "slug": "monarch-denim-overshirt",
+      "description": "Washed denim overshirt made for layered looks and a confident casual profile.",
+      "price": 2899,
+      "comparePrice": 3399,
+      "stock": 22,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Midnight Blue"
+      ],
+      "categoryId": 4,
+      "categoryName": "Streetwear",
+      "categorySlug": "streetwear",
+      "productType": "Overshirt"
+    },
+    {
+      "id": 8,
+      "name": "Luna Ribbed Co-ord",
+      "slug": "luna-ribbed-coord",
+      "description": "Soft ribbed lounge co-ord that feels refined enough for both home and city wear.",
+      "price": 2799,
+      "comparePrice": 3299,
+      "stock": 19,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Clay",
+        "Cream"
+      ],
+      "categoryId": 2,
+      "categoryName": "Essentials",
+      "categorySlug": "essentials",
+      "productType": "Lounge Set"
+    },
+    {
+      "id": 9,
+      "name": "Harbor Belted Trench",
+      "slug": "harbor-belted-trench",
+      "description": "Classic belted trench with a fluid drape and polished city-ready structure.",
+      "price": 5399,
+      "comparePrice": 6199,
+      "stock": 12,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Camel",
+        "Slate"
+      ],
+      "categoryId": 1,
+      "categoryName": "Outerwear",
+      "categorySlug": "outerwear",
+      "productType": "Trench Coat"
+    },
+    {
+      "id": 10,
+      "name": "Eclipse Puffer Vest",
+      "slug": "eclipse-puffer-vest",
+      "description": "A cropped puffer vest built for transitional weather and clean layered fits.",
+      "price": 3199,
+      "comparePrice": 3799,
+      "stock": 24,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Onyx",
+        "Sand"
+      ],
+      "categoryId": 1,
+      "categoryName": "Outerwear",
+      "categorySlug": "outerwear",
+      "productType": "Vest"
+    },
+    {
+      "id": 11,
+      "name": "Meridian Wool Coat",
+      "slug": "meridian-wool-coat",
+      "description": "Longline wool coat tailored for statement layering with a refined minimalist finish.",
+      "price": 6499,
+      "comparePrice": 7299,
+      "stock": 9,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Espresso",
+        "Ash"
+      ],
+      "categoryId": 1,
+      "categoryName": "Outerwear",
+      "categorySlug": "outerwear",
+      "productType": "Coat"
+    },
+    {
+      "id": 12,
+      "name": "Drift Linen Shirt",
+      "slug": "drift-linen-shirt",
+      "description": "Breathable linen shirt with a relaxed silhouette for easy premium daily styling.",
+      "price": 1899,
+      "comparePrice": 2299,
+      "stock": 28,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "categoryId": 2,
+      "categoryName": "Essentials",
+      "categorySlug": "essentials",
+      "productType": "Shirt"
+    },
+    {
+      "id": 13,
+      "name": "Form Crew Sweatshirt",
+      "slug": "form-crew-sweatshirt",
+      "description": "Soft structured sweatshirt with a premium hand-feel and a sharp everyday shape.",
+      "price": 2199,
+      "comparePrice": 2699,
+      "stock": 31,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Stone",
+        "Forest"
+      ],
+      "categoryId": 2,
+      "categoryName": "Essentials",
+      "categorySlug": "essentials",
+      "productType": "Sweatshirt"
+    },
+    {
+      "id": 14,
+      "name": "Echo Pleated Shirt",
+      "slug": "echo-pleated-shirt",
+      "description": "Modern pleated shirt designed to bring texture and movement into smart-casual looks.",
+      "price": 2499,
+      "comparePrice": 2999,
+      "stock": 17,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Black"
+      ],
+      "categoryId": 2,
+      "categoryName": "Essentials",
+      "categorySlug": "essentials",
+      "productType": "Shirt"
+    },
+    {
+      "id": 15,
+      "name": "Solstice Wrap Dress",
+      "slug": "solstice-wrap-dress",
+      "description": "Elegant wrap dress with a flattering waistline and a fluid event-ready silhouette.",
+      "price": 3599,
+      "comparePrice": 4199,
+      "stock": 13,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Wine",
+        "Ink"
+      ],
+      "categoryId": 3,
+      "categoryName": "Womenswear",
+      "categorySlug": "womenswear",
+      "productType": "Wrap Dress"
+    },
+    {
+      "id": 16,
+      "name": "Atelier Pleated Skirt",
+      "slug": "atelier-pleated-skirt",
+      "description": "Knife-pleated midi skirt crafted for effortless day-to-evening styling.",
+      "price": 2399,
+      "comparePrice": 2899,
+      "stock": 20,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Taupe",
+        "Midnight"
+      ],
+      "categoryId": 3,
+      "categoryName": "Womenswear",
+      "categorySlug": "womenswear",
+      "productType": "Skirt"
+    },
+    {
+      "id": 17,
+      "name": "Nova Corset Top",
+      "slug": "nova-corset-top",
+      "description": "A sculpted corset-inspired top designed for high-impact evening styling.",
+      "price": 2299,
+      "comparePrice": 2799,
+      "stock": 15,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "colors": [
+        "Black",
+        "Rose"
+      ],
+      "categoryId": 3,
+      "categoryName": "Womenswear",
+      "categorySlug": "womenswear",
+      "productType": "Top"
+    },
+    {
+      "id": 18,
+      "name": "Metro Relaxed Hoodie",
+      "slug": "metro-relaxed-hoodie",
+      "description": "Oversized hoodie with a dense brushed finish and a bold off-duty attitude.",
+      "price": 2599,
+      "comparePrice": 3099,
+      "stock": 27,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Charcoal",
+        "Moss"
+      ],
+      "categoryId": 4,
+      "categoryName": "Streetwear",
+      "categorySlug": "streetwear",
+      "productType": "Hoodie"
+    },
+    {
+      "id": 19,
+      "name": "Signal Parachute Pants",
+      "slug": "signal-parachute-pants",
+      "description": "Utility-inspired parachute pants with volume, movement, and statement pockets.",
+      "price": 2999,
+      "comparePrice": 3499,
+      "stock": 18,
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Graphite"
+      ],
+      "categoryId": 4,
+      "categoryName": "Streetwear",
+      "categorySlug": "streetwear",
+      "productType": "Pants"
+    },
+    {
+      "id": 20,
+      "name": "District Graphic Tee",
+      "slug": "district-graphic-tee",
+      "description": "Graphic street tee with a relaxed drop-shoulder fit and heavyweight fabric feel.",
+      "price": 1699,
+      "comparePrice": 2099,
+      "stock": 33,
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "categoryId": 4,
+      "categoryName": "Streetwear",
+      "categorySlug": "streetwear",
+      "productType": "Graphic Tee"
+    }
+  ],
+  "cartItems": [],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "totalAmount": 3599,
+      "status": "Placed",
+      "shippingName": "Annu Sihag",
+      "shippingEmail": "annusihag@gmail.com",
+      "shippingPhone": "9813237427",
+      "shippingAddress": "hddfy98ocwi",
+      "paymentMethod": "Cash on Delivery",
+      "createdAt": "2026-04-19T16:21:28.010Z",
+      "items": [
+        {
+          "productName": "Solstice Wrap Dress",
+          "unitPrice": 3599,
+          "quantity": 1,
+          "size": "XS",
+          "color": "Wine"
+        }
+      ]
+    }
+  ]
+}
