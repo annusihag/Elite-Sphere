@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Elite Sphere Store
 
 A full-stack ecommerce website for a clothing brand built with:
